@@ -1,0 +1,48 @@
+@font-face {
+    font-family: 'CursedTimerUlil-Aznm';
+    src: url(CursedTimerUlil-Aznm.ttf)
+}
+
+body {
+    margin: 0;
+    background-color: #18244D;
+    font-family: "Oxanium", sans-serif;
+    text-align: center;
+     
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.column {
+    color: white;
+    font-size: 35px;
+    margin-top: 120px;
+}
+
+#homeScore {
+    background: black;
+    color: red;
+    font-size: 50px;
+    width: 120px;
+    margin: 20px;
+}
+
+#guestScore {
+    background: black;
+    color: red;
+    font-size: 50px;
+    width: 120px;
+    margin: 20px;
+}
+
+button {
+    background: none;
+    color: beige;
+}
+
+
+
+
